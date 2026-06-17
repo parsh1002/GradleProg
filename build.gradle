@@ -1,0 +1,24 @@
+plugins{
+id 'java'
+id 'application'
+}
+
+repositories{
+mavenCentral()
+}
+
+dependencies{
+implementation 'com.google.guava:guava:31.1-jre'
+testImplementation 'junit:junit:4.13.2'
+}
+
+application{
+mainClass = 'app.src.main.java.org.example.App'
+}
+
+tasks.register('display'){
+doLast{
+println 'This is Parshva Jain'
+}
+}
+
